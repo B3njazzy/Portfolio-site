@@ -6,6 +6,7 @@
 //    cat   = Property, Social, Event or Brand (this decides which filter button shows it)
 //    tag   = optional small label under the title, for example "Book cover"
 window.WORKS=[
+  {"img": "13.jpg", "title": "My new flyer", "cat": "Property"},
   {"img": "gwagwalada-pre-launch-sale.jpg", "title": "Gwagwalada pre-launch sale", "cat": "Property"},
   {"img": "kuje-junction-land-offer.jpg", "title": "Kuje Junction land offer", "cat": "Property"},
   {"img": "peace-of-mind-campaign.jpg", "title": "Peace of mind campaign", "cat": "Property"},
